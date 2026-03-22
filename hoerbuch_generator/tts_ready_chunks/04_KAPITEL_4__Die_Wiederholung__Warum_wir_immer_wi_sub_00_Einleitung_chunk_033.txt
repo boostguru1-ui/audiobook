@@ -1,0 +1,1 @@
+Erst wenn der Zustand sich ändert, ändert sich die Entscheidung

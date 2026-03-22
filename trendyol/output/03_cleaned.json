@@ -1,0 +1,1005 @@
+[
+  {
+    "model": "FH2",
+    "purchase_price_usd": 3.0,
+    "description": "Seti",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH2",
+    "stock_code": "FH2",
+    "title": "FULLTECH FH2",
+    "sale_price_try": 192.0,
+    "list_price_try": 230.4,
+    "html_description": "\n            <h3>FULLTECH FH2</h3>\n            <p>Seti</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH2</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "USB3",
+    "purchase_price_usd": 11.0,
+    "description": "Koli Adeti: 200 Koli Adeti: 200 Koli Adeti: 100",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_USB3",
+    "stock_code": "USB3",
+    "title": "FULLTECH USB3",
+    "sale_price_try": 704.0,
+    "list_price_try": 844.8,
+    "html_description": "\n            <h3>FULLTECH USB3</h3>\n            <p>Koli Adeti: 200 Koli Adeti: 200 Koli Adeti: 100</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> USB3</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FH8",
+    "purchase_price_usd": 11.0,
+    "description": "7-in-1 USB-C Hub 4-in-1 USB-C Hub 2-in-1 USB-C Hub",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH8",
+    "stock_code": "FH8",
+    "title": "FULLTECH FH8",
+    "sale_price_try": 704.0,
+    "list_price_try": 844.8,
+    "html_description": "\n            <h3>FULLTECH FH8</h3>\n            <p>7-in-1 USB-C Hub 4-in-1 USB-C Hub 2-in-1 USB-C Hub</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH8</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "PD60",
+    "purchase_price_usd": 5.0,
+    "description": "Koli Adeti: 100 Koli Adeti: 100 Koli Adeti: 200",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_PD60",
+    "stock_code": "PD60",
+    "title": "FULLTECH PD60",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH PD60</h3>\n            <p>Koli Adeti: 100 Koli Adeti: 100 Koli Adeti: 200</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> PD60</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FH11",
+    "purchase_price_usd": 5.0,
+    "description": "2-in-1 USB-C Hub 2-in-1 USB-C Hub 2-in-1 USB-C Hub",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH11",
+    "stock_code": "FH11",
+    "title": "FULLTECH FH11",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FH11</h3>\n            <p>2-in-1 USB-C Hub 2-in-1 USB-C Hub 2-in-1 USB-C Hub</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH11</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "PD60",
+    "purchase_price_usd": 2.0,
+    "description": "Koli Adeti: 200 Koli Adeti: 200 Koli Adeti: 200",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_PD60",
+    "stock_code": "PD60",
+    "title": "FULLTECH PD60",
+    "sale_price_try": 128.0,
+    "list_price_try": 153.6,
+    "html_description": "\n            <h3>FULLTECH PD60</h3>\n            <p>Koli Adeti: 200 Koli Adeti: 200 Koli Adeti: 200</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> PD60</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FH14",
+    "purchase_price_usd": 2.0,
+    "description": "AUX Ses Kablosu AUX Ses Kablosu USB-C Çoklayıcı",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH14",
+    "stock_code": "FH14",
+    "title": "FULLTECH FH14",
+    "sale_price_try": 128.0,
+    "list_price_try": 153.6,
+    "html_description": "\n            <h3>FULLTECH FH14</h3>\n            <p>AUX Ses Kablosu AUX Ses Kablosu USB-C Çoklayıcı</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH14</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FH20",
+    "purchase_price_usd": 7.0,
+    "description": "USB-C Çoklayıcı USB-C Çoklayıcı USB-C Çoklayıcı",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH20",
+    "stock_code": "FH20",
+    "title": "FULLTECH FH20",
+    "sale_price_try": 448.0,
+    "list_price_try": 537.6,
+    "html_description": "\n            <h3>FULLTECH FH20</h3>\n            <p>USB-C Çoklayıcı USB-C Çoklayıcı USB-C Çoklayıcı</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH20</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FH24",
+    "purchase_price_usd": 3.25,
+    "description": "USB-C Çoklayıcı USB-A Çoklayıcı",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FH24",
+    "stock_code": "FH24",
+    "title": "FULLTECH FH24",
+    "sale_price_try": 208.0,
+    "list_price_try": 249.6,
+    "html_description": "\n            <h3>FULLTECH FH24</h3>\n            <p>USB-C Çoklayıcı USB-A Çoklayıcı</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FH24</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC21",
+    "purchase_price_usd": 12.5,
+    "description": "25W Seyahat Şarj Adaptörü 45W Seyahat Şarj Adaptörü 100W, Hızlı Şarj Adaptörü",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC21",
+    "stock_code": "FC21",
+    "title": "FULLTECH FC21",
+    "sale_price_try": 800.0,
+    "list_price_try": 960.0,
+    "html_description": "\n            <h3>FULLTECH FC21</h3>\n            <p>25W Seyahat Şarj Adaptörü 45W Seyahat Şarj Adaptörü 100W, Hızlı Şarj Adaptörü</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC21</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC44",
+    "purchase_price_usd": 1.5,
+    "description": "Şarj Kablosu Şarj Kablosu Şarj Kablosu",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC44",
+    "stock_code": "FC44",
+    "title": "FULLTECH FC44",
+    "sale_price_try": 96.0,
+    "list_price_try": 115.2,
+    "html_description": "\n            <h3>FULLTECH FC44</h3>\n            <p>Şarj Kablosu Şarj Kablosu Şarj Kablosu</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC44</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC54",
+    "purchase_price_usd": 22.0,
+    "description": "67W Masaüstü Şarj Cihazı 65W Masaüstü Şarj Cihazı Şarj Kablosu",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC54",
+    "stock_code": "FC54",
+    "title": "FULLTECH FC54",
+    "sale_price_try": 1408.0,
+    "list_price_try": 1689.6,
+    "html_description": "\n            <h3>FULLTECH FC54</h3>\n            <p>67W Masaüstü Şarj Cihazı 65W Masaüstü Şarj Cihazı Şarj Kablosu</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC54</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC56",
+    "purchase_price_usd": 12.0,
+    "description": "65W Seyahat Şarj Adaptörü 45W Seyahat Şarj Adaptörü 35W Seyahat Şarj Adaptörü",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC56",
+    "stock_code": "FC56",
+    "title": "FULLTECH FC56",
+    "sale_price_try": 768.0,
+    "list_price_try": 921.6,
+    "html_description": "\n            <h3>FULLTECH FC56</h3>\n            <p>65W Seyahat Şarj Adaptörü 45W Seyahat Şarj Adaptörü 35W Seyahat Şarj Adaptörü</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC56</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC60",
+    "purchase_price_usd": 7.0,
+    "description": "35W Seyahat Şarj Adaptörü 35W Seyahat Şarj Adaptörü 140W, Hızlı Şarj Adaptörü",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC60",
+    "stock_code": "FC60",
+    "title": "FULLTECH FC60",
+    "sale_price_try": 448.0,
+    "list_price_try": 537.6,
+    "html_description": "\n            <h3>FULLTECH FC60</h3>\n            <p>35W Seyahat Şarj Adaptörü 35W Seyahat Şarj Adaptörü 140W, Hızlı Şarj Adaptörü</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC60</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC69",
+    "purchase_price_usd": 5.5,
+    "description": "65W, Hızlı Şarj Adaptörü 30W, Hızlı Şarj Adaptörü",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC69",
+    "stock_code": "FC69",
+    "title": "FULLTECH FC69",
+    "sale_price_try": 352.0,
+    "list_price_try": 422.4,
+    "html_description": "\n            <h3>FULLTECH FC69</h3>\n            <p>65W, Hızlı Şarj Adaptörü 30W, Hızlı Şarj Adaptörü</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC69</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FC151",
+    "purchase_price_usd": 2.75,
+    "description": "Çoklu Şarj Kablosu",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FC151",
+    "stock_code": "FC151",
+    "title": "FULLTECH FC151",
+    "sale_price_try": 176.0,
+    "list_price_try": 211.2,
+    "html_description": "\n            <h3>FULLTECH FC151</h3>\n            <p>Çoklu Şarj Kablosu</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FC151</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP11",
+    "purchase_price_usd": 11.0,
+    "description": "Powerbank Powerbank Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP11",
+    "stock_code": "FP11",
+    "title": "FULLTECH FP11",
+    "sale_price_try": 704.0,
+    "list_price_try": 844.8,
+    "html_description": "\n            <h3>FULLTECH FP11</h3>\n            <p>Powerbank Powerbank Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP11</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP21",
+    "purchase_price_usd": 12.0,
+    "description": "Powerbank Powerbank Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP21",
+    "stock_code": "FP21",
+    "title": "FULLTECH FP21",
+    "sale_price_try": 768.0,
+    "list_price_try": 921.6,
+    "html_description": "\n            <h3>FULLTECH FP21</h3>\n            <p>Powerbank Powerbank Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP21</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP25",
+    "purchase_price_usd": 15.0,
+    "description": "Powerbank Powerbank Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP25",
+    "stock_code": "FP25",
+    "title": "FULLTECH FP25",
+    "sale_price_try": 960.0,
+    "list_price_try": 1152.0,
+    "html_description": "\n            <h3>FULLTECH FP25</h3>\n            <p>Powerbank Powerbank Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP25</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP31",
+    "purchase_price_usd": 18.0,
+    "description": "Powerbank Powerbank Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP31",
+    "stock_code": "FP31",
+    "title": "FULLTECH FP31",
+    "sale_price_try": 1152.0,
+    "list_price_try": 1382.4,
+    "html_description": "\n            <h3>FULLTECH FP31</h3>\n            <p>Powerbank Powerbank Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP31</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP38",
+    "purchase_price_usd": 11.0,
+    "description": "Powerbank Powerbank Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP38",
+    "stock_code": "FP38",
+    "title": "FULLTECH FP38",
+    "sale_price_try": 704.0,
+    "list_price_try": 844.8,
+    "html_description": "\n            <h3>FULLTECH FP38</h3>\n            <p>Powerbank Powerbank Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP38</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FP46",
+    "purchase_price_usd": 15.0,
+    "description": "Powerbank",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FP46",
+    "stock_code": "FP46",
+    "title": "FULLTECH FP46",
+    "sale_price_try": 960.0,
+    "list_price_try": 1152.0,
+    "html_description": "\n            <h3>FULLTECH FP46</h3>\n            <p>Powerbank</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FP46</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FE3",
+    "purchase_price_usd": 2.75,
+    "description": "Kablolu Kulaklık Kulakiçi Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FE3",
+    "stock_code": "FE3",
+    "title": "FULLTECH FE3",
+    "sale_price_try": 176.0,
+    "list_price_try": 211.2,
+    "html_description": "\n            <h3>FULLTECH FE3</h3>\n            <p>Kablolu Kulaklık Kulakiçi Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FE3</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB11",
+    "purchase_price_usd": 12.0,
+    "description": "Kablosuz Kulaklık Kulakiçi Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB11",
+    "stock_code": "FB11",
+    "title": "FULLTECH FB11",
+    "sale_price_try": 768.0,
+    "list_price_try": 921.6,
+    "html_description": "\n            <h3>FULLTECH FB11</h3>\n            <p>Kablosuz Kulaklık Kulakiçi Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB11</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB15",
+    "purchase_price_usd": 10.0,
+    "description": "Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB15",
+    "stock_code": "FB15",
+    "title": "FULLTECH FB15",
+    "sale_price_try": 640.0,
+    "list_price_try": 768.0,
+    "html_description": "\n            <h3>FULLTECH FB15</h3>\n            <p>Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB15</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB21",
+    "purchase_price_usd": 15.0,
+    "description": "FULLTECH FB21 - Hochwertiges Produkt",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB21",
+    "stock_code": "FB21",
+    "title": "FULLTECH FB21",
+    "sale_price_try": 960.0,
+    "list_price_try": 1152.0,
+    "html_description": "\n            <h3>FULLTECH FB21</h3>\n            <p>FULLTECH FB21 - Hochwertiges Produkt</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB21</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB19",
+    "purchase_price_usd": 10.0,
+    "description": "Kablosuz Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB19",
+    "stock_code": "FB19",
+    "title": "FULLTECH FB19",
+    "sale_price_try": 640.0,
+    "list_price_try": 768.0,
+    "html_description": "\n            <h3>FULLTECH FB19</h3>\n            <p>Kablosuz Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB19</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB25",
+    "purchase_price_usd": 13.0,
+    "description": "Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB25",
+    "stock_code": "FB25",
+    "title": "FULLTECH FB25",
+    "sale_price_try": 832.0,
+    "list_price_try": 998.4,
+    "html_description": "\n            <h3>FULLTECH FB25</h3>\n            <p>Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB25</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FB28",
+    "purchase_price_usd": 16.0,
+    "description": "Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FB28",
+    "stock_code": "FB28",
+    "title": "FULLTECH FB28",
+    "sale_price_try": 1024.0,
+    "list_price_try": 1228.8,
+    "html_description": "\n            <h3>FULLTECH FB28</h3>\n            <p>Kablosuz Kulaklık Kablosuz Kulaklık Kablosuz Kulaklık</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FB28</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FXS1",
+    "purchase_price_usd": 75.0,
+    "description": "Hoparlör Hoparlör",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FXS1",
+    "stock_code": "FXS1",
+    "title": "FULLTECH FXS1",
+    "sale_price_try": 4800.0,
+    "list_price_try": 5760.0,
+    "html_description": "\n            <h3>FULLTECH FXS1</h3>\n            <p>Hoparlör Hoparlör</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FXS1</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD3",
+    "purchase_price_usd": 11.0,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD3",
+    "stock_code": "FHD3",
+    "title": "FULLTECH FHD3",
+    "sale_price_try": 704.0,
+    "list_price_try": 844.8,
+    "html_description": "\n            <h3>FULLTECH FHD3</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD3</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD9",
+    "purchase_price_usd": 4.5,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD9",
+    "stock_code": "FHD9",
+    "title": "FULLTECH FHD9",
+    "sale_price_try": 288.0,
+    "list_price_try": 345.6,
+    "html_description": "\n            <h3>FULLTECH FHD9</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD9</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD13",
+    "purchase_price_usd": 5.0,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD13",
+    "stock_code": "FHD13",
+    "title": "FULLTECH FHD13",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FHD13</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD13</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD17",
+    "purchase_price_usd": 8.0,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD17",
+    "stock_code": "FHD17",
+    "title": "FULLTECH FHD17",
+    "sale_price_try": 512.0,
+    "list_price_try": 614.4,
+    "html_description": "\n            <h3>FULLTECH FHD17</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD17</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD20",
+    "purchase_price_usd": 5.0,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD20",
+    "stock_code": "FHD20",
+    "title": "FULLTECH FHD20",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FHD20</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD20</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD23",
+    "purchase_price_usd": 5.5,
+    "description": "Tutacak Tutacak Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD23",
+    "stock_code": "FHD23",
+    "title": "FULLTECH FHD23",
+    "sale_price_try": 352.0,
+    "list_price_try": 422.4,
+    "html_description": "\n            <h3>FULLTECH FHD23</h3>\n            <p>Tutacak Tutacak Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD23</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FHD27",
+    "purchase_price_usd": 7.5,
+    "description": "Tutacak",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FHD27",
+    "stock_code": "FHD27",
+    "title": "FULLTECH FHD27",
+    "sale_price_try": 480.0,
+    "list_price_try": 576.0,
+    "html_description": "\n            <h3>FULLTECH FHD27</h3>\n            <p>Tutacak</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FHD27</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD1",
+    "purchase_price_usd": 3.0,
+    "description": "4GB SD Kart 8GB SD Kart 16GB SD Kart",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD1",
+    "stock_code": "FD1",
+    "title": "FULLTECH FD1",
+    "sale_price_try": 192.0,
+    "list_price_try": 230.4,
+    "html_description": "\n            <h3>FULLTECH FD1</h3>\n            <p>4GB SD Kart 8GB SD Kart 16GB SD Kart</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD1</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD4",
+    "purchase_price_usd": 5.0,
+    "description": "32GB SD Kart 64GB SD Kart 128GB SD Kart",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD4",
+    "stock_code": "FD4",
+    "title": "FULLTECH FD4",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FD4</h3>\n            <p>32GB SD Kart 64GB SD Kart 128GB SD Kart</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD4</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD7",
+    "purchase_price_usd": 3.0,
+    "description": "4GB FLASH BELLEK 8GB FLASH BELLEK 16GB FLASH BELLEK",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD7",
+    "stock_code": "FD7",
+    "title": "FULLTECH FD7",
+    "sale_price_try": 192.0,
+    "list_price_try": 230.4,
+    "html_description": "\n            <h3>FULLTECH FD7</h3>\n            <p>4GB FLASH BELLEK 8GB FLASH BELLEK 16GB FLASH BELLEK</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD7</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD10",
+    "purchase_price_usd": 4.5,
+    "description": "32GB FLASH BELLEK 64GB FLASH BELLEK 128GB FLASH BELLEK",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD10",
+    "stock_code": "FD10",
+    "title": "FULLTECH FD10",
+    "sale_price_try": 288.0,
+    "list_price_try": 345.6,
+    "html_description": "\n            <h3>FULLTECH FD10</h3>\n            <p>32GB FLASH BELLEK 64GB FLASH BELLEK 128GB FLASH BELLEK</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD10</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD13",
+    "purchase_price_usd": 28.0,
+    "description": "256GB SD Kart 256GB FLASH BELLEK",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD13",
+    "stock_code": "FD13",
+    "title": "FULLTECH FD13",
+    "sale_price_try": 1792.0,
+    "list_price_try": 2150.4,
+    "html_description": "\n            <h3>FULLTECH FD13</h3>\n            <p>256GB SD Kart 256GB FLASH BELLEK</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD13</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FD11",
+    "purchase_price_usd": 5.0,
+    "description": "AirTag",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FD11",
+    "stock_code": "FD11",
+    "title": "FULLTECH FD11",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FD11</h3>\n            <p>AirTag</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FD11</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "SS2244",
+    "purchase_price_usd": null,
+    "description": "FULLTECH SS2244 - Hochwertiges Produkt",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_SS2244",
+    "stock_code": "SS2244",
+    "title": "FULLTECH SS2244",
+    "sale_price_try": 99.99,
+    "list_price_try": 119.99,
+    "html_description": "\n            <h3>FULLTECH SS2244</h3>\n            <p>FULLTECH SS2244 - Hochwertiges Produkt</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> SS2244</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "SS2255",
+    "purchase_price_usd": null,
+    "description": "SSSTTTOOOKKKTTTAAA!!!",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_SS2255",
+    "stock_code": "SS2255",
+    "title": "FULLTECH SS2255",
+    "sale_price_try": 99.99,
+    "list_price_try": 119.99,
+    "html_description": "\n            <h3>FULLTECH SS2255</h3>\n            <p>SSSTTTOOOKKKTTTAAA!!!</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> SS2255</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "SS2244",
+    "purchase_price_usd": null,
+    "description": "FULLTECH SS2244 - Hochwertiges Produkt",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_SS2244",
+    "stock_code": "SS2244",
+    "title": "FULLTECH SS2244",
+    "sale_price_try": 99.99,
+    "list_price_try": 119.99,
+    "html_description": "\n            <h3>FULLTECH SS2244</h3>\n            <p>FULLTECH SS2244 - Hochwertiges Produkt</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> SS2244</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "SS2255",
+    "purchase_price_usd": null,
+    "description": "FULLTECH SS2255 - Hochwertiges Produkt",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_SS2255",
+    "stock_code": "SS2255",
+    "title": "FULLTECH SS2255",
+    "sale_price_try": 99.99,
+    "list_price_try": 119.99,
+    "html_description": "\n            <h3>FULLTECH SS2255</h3>\n            <p>FULLTECH SS2255 - Hochwertiges Produkt</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> SS2255</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC1",
+    "purchase_price_usd": 6.0,
+    "description": "Sunset Desert Brown Desert Black 600D Star Sky Desert Blue Dawm Orange",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC1",
+    "stock_code": "FTPC1",
+    "title": "FULLTECH FTPC1",
+    "sale_price_try": 384.0,
+    "list_price_try": 460.8,
+    "html_description": "\n            <h3>FULLTECH FTPC1</h3>\n            <p>Sunset Desert Brown Desert Black 600D Star Sky Desert Blue Dawm Orange</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC1</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC2",
+    "purchase_price_usd": 12.0,
+    "description": "Green Blue Red Orange",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC2",
+    "stock_code": "FTPC2",
+    "title": "FULLTECH FTPC2",
+    "sale_price_try": 768.0,
+    "list_price_try": 921.6,
+    "html_description": "\n            <h3>FULLTECH FTPC2</h3>\n            <p>Green Blue Red Orange</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC2</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC3",
+    "purchase_price_usd": 8.0,
+    "description": "Royal Blue Black White Titanium Gray Desert Gold Orange",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC3",
+    "stock_code": "FTPC3",
+    "title": "FULLTECH FTPC3",
+    "sale_price_try": 512.0,
+    "list_price_try": 614.4,
+    "html_description": "\n            <h3>FULLTECH FTPC3</h3>\n            <p>Royal Blue Black White Titanium Gray Desert Gold Orange</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC3</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC4",
+    "purchase_price_usd": 5.0,
+    "description": "Telefon Kılıfı Telefon Kılıfı",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC4",
+    "stock_code": "FTPC4",
+    "title": "FULLTECH FTPC4",
+    "sale_price_try": 320.0,
+    "list_price_try": 384.0,
+    "html_description": "\n            <h3>FULLTECH FTPC4</h3>\n            <p>Telefon Kılıfı Telefon Kılıfı</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC4</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC6",
+    "purchase_price_usd": 10.0,
+    "description": "Black Gray Gold Orange",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC6",
+    "stock_code": "FTPC6",
+    "title": "FULLTECH FTPC6",
+    "sale_price_try": 640.0,
+    "list_price_try": 768.0,
+    "html_description": "\n            <h3>FULLTECH FTPC6</h3>\n            <p>Black Gray Gold Orange</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC6</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC7",
+    "purchase_price_usd": 6.0,
+    "description": "Bamboo Black Bamboo Blue Bamboo Green 600D white Classic Orange Bamboo orange Bamboo Red",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC7",
+    "stock_code": "FTPC7",
+    "title": "FULLTECH FTPC7",
+    "sale_price_try": 384.0,
+    "list_price_try": 460.8,
+    "html_description": "\n            <h3>FULLTECH FTPC7</h3>\n            <p>Bamboo Black Bamboo Blue Bamboo Green 600D white Classic Orange Bamboo orange Bamboo Red</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC7</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "FTPC8",
+    "purchase_price_usd": 10.0,
+    "description": "Orange Gray Blue",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_FTPC8",
+    "stock_code": "FTPC8",
+    "title": "FULLTECH FTPC8",
+    "sale_price_try": 640.0,
+    "list_price_try": 768.0,
+    "html_description": "\n            <h3>FULLTECH FTPC8</h3>\n            <p>Orange Gray Blue</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> FTPC8</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "AMG33",
+    "purchase_price_usd": 25.0,
+    "description": "FULLTECH AMG33 - Hochwertiges Produkt",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_AMG33",
+    "stock_code": "AMG33",
+    "title": "FULLTECH AMG33",
+    "sale_price_try": 1600.0,
+    "list_price_try": 1920.0,
+    "html_description": "\n            <h3>FULLTECH AMG33</h3>\n            <p>FULLTECH AMG33 - Hochwertiges Produkt</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> AMG33</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "AMG8",
+    "purchase_price_usd": 16.0,
+    "description": "Masaj Aleti Sinek Tuzagı",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_AMG8",
+    "stock_code": "AMG8",
+    "title": "FULLTECH AMG8",
+    "sale_price_try": 1024.0,
+    "list_price_try": 1228.8,
+    "html_description": "\n            <h3>FULLTECH AMG8</h3>\n            <p>Masaj Aleti Sinek Tuzagı</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> AMG8</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "AQM02",
+    "purchase_price_usd": 6.5,
+    "description": "Sinek Tuzagı Masaüstü Fan Araç Süpürgesi",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_AQM02",
+    "stock_code": "AQM02",
+    "title": "FULLTECH AQM02",
+    "sale_price_try": 416.0,
+    "list_price_try": 499.2,
+    "html_description": "\n            <h3>FULLTECH AQM02</h3>\n            <p>Sinek Tuzagı Masaüstü Fan Araç Süpürgesi</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> AQM02</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "AFB1",
+    "purchase_price_usd": 6.0,
+    "description": "Tüy Toplayıcı Şişme Yatak Elektrikli Isıtıcı Fan",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_AFB1",
+    "stock_code": "AFB1",
+    "title": "FULLTECH AFB1",
+    "sale_price_try": 384.0,
+    "list_price_try": 460.8,
+    "html_description": "\n            <h3>FULLTECH AFB1</h3>\n            <p>Tüy Toplayıcı Şişme Yatak Elektrikli Isıtıcı Fan</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> AFB1</p>\n            ",
+    "quantity": 10
+  },
+  {
+    "model": "APR1",
+    "purchase_price_usd": 90.0,
+    "description": "Taşınabilir Projektör Taşınabilir Projektör",
+    "brand": "FULLTECH",
+    "images": [
+      "https://via.placeholder.com/1200x1800"
+    ],
+    "category": "Elektronik",
+    "barcode": "FULLTECH_APR1",
+    "stock_code": "APR1",
+    "title": "FULLTECH APR1",
+    "sale_price_try": 5760.0,
+    "list_price_try": 6912.0,
+    "html_description": "\n            <h3>FULLTECH APR1</h3>\n            <p>Taşınabilir Projektör Taşınabilir Projektör</p>\n            <p><strong>Marke:</strong> FULLTECH</p>\n            <p><strong>Modell:</strong> APR1</p>\n            ",
+    "quantity": 10
+  }
+]

@@ -1,0 +1,1 @@
+Dieser Wechsel kann in Sekunden stattfinden, wenn der Impuls klein genug ist

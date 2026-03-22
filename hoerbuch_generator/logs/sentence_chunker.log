@@ -1,0 +1,4 @@
+2026-03-17 15:28:52,720 - INFO - Starte Satz-Chunking von Kommandozeile.
+2026-03-17 15:28:52,720 - INFO - 🚀 Starte Satz-Chunking für: /home/murat/ai-company/projects/hoerbuch_generator/veredelt_output
+2026-03-17 15:28:52,721 - INFO - Output-Ordner für Chunks: /home/murat/ai-company/projects/hoerbuch_generator/tts_chunks
+2026-03-17 15:28:52,722 - WARNING - WARNUNG: Keine .txt Dateien im Input gefunden: /home/murat/ai-company/projects/hoerbuch_generator/veredelt_output

@@ -1,0 +1,1 @@
+Diese Sicherheitsumwandlung ist der eigentliche Wert von Konsistenz

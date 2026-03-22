@@ -1,0 +1,1 @@
+Dann erkennt der Algorithmus nicht nur Muster der Vergangenheit – er erkennt auch Möglichkeiten der Gegenwart

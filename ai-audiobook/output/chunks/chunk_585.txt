@@ -1,0 +1,4 @@
+Dieser Mechanismus erklärt, warum manche Gespräche scheitern, obwohl beide Personen „recht haben“.
+Sie scheitern, weil die States nicht kompatibel sind.
+Zwei Nervensysteme sprechen aneinander vorbei, während die Worte versuchen aufzuholen.
+Deshalb können zwei Menschen mit identischer Logik zu völlig unterschiedlichen Ergebnissen kommen – die State-Signaturen entscheiden.

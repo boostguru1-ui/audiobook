@@ -1,0 +1,1 @@
+Dysfunktionale Beziehungen bestehen oft aus Zyklen von Aktivierung und kurzzeitiger Entspannung

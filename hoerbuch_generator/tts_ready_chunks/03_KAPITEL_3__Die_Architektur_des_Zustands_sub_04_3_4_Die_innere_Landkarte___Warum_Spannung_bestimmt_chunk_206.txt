@@ -1,0 +1,1 @@
+Dieser Raum öffnet oder schließt sich je nach Zustand

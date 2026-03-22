@@ -1,0 +1,1 @@
+Wenn es versteht, dass Zustands nicht privat sind, sondern kollektiv

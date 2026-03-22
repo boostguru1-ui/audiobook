@@ -1,0 +1,1 @@
+Der Zustand ist stärker als Charakter, weil Charakter ein Konstrukt ist, während Zustand ein körperlicher Zustand ist

@@ -1,0 +1,3 @@
+4  chunk 005 4 4 Universelle Übertragung
+
+Diese Dynamik bildet den Übergang ins nächste Kapitel. Denn wenn Zustands Zustands anziehen, bedeutet das: Wir können Beziehungen verändern, indem wir unseren eigenen Zustand verändern. Wir müssen nicht das ganze System kontrollieren – nur die eigene Signatur.

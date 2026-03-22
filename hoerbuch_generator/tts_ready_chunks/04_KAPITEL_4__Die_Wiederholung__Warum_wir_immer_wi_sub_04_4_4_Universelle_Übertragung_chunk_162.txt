@@ -1,0 +1,1 @@
+Jeder Zustand beeinflusst die anderen, und alle Zustands erzeugen ein gemeinsames Feld

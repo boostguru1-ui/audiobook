@@ -1,0 +1,1 @@
+Die Körperkarte zeigt immer, welcher State aktiv ist. Die Kunst besteht darin, diese Linien wahrzunehmen, bevor der State das gesamte Verhalten bestimmt. Wer seine Karte erkennt, kann seinen Kurs korrigieren.

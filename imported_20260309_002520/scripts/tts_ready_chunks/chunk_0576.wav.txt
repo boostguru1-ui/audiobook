@@ -1,0 +1,1 @@
+Eine starre Haltung erzeugt überkontrolliertes Verhalten. Eine ausgewogene Haltung erzeugt kohärentes Verhalten. Haltung ist nicht nur Ausdruck des Zustände . sie ist ein Auslöser für den Zustand.

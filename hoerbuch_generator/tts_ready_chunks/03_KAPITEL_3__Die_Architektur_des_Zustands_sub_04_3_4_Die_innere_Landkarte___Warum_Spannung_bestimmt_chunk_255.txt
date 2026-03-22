@@ -1,0 +1,1 @@
+Interozeption macht sichtbar, welcher Zustand gerade aktiv ist, und gibt dem Menschen die Möglichkeit, bewusst einzugreifen

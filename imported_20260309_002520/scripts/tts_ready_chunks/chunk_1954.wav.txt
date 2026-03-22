@@ -1,0 +1,1 @@
+Strategie ohne Zustand ist wie ein Kompass ohne Boden. Erst wenn der Zustand stimmt, wird Strategie lebendig. Dann entsteht eine natürliche Bewegung, die nicht künstlich erzeugt werden muss.

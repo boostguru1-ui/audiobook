@@ -1,0 +1,1 @@
+Wenn die Karte eng ist, wird Verhalten eng. Wenn die Karte weit ist, wird Verhalten weit. Wenn die Karte fragmentiert ist, wird Verhalten brüchig.

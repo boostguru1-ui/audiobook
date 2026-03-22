@@ -1,0 +1,1 @@
+Der Kontext ändert sich, aber das innere Programm bleibt gleich, bis es bewusst gemacht und überschrieben wird

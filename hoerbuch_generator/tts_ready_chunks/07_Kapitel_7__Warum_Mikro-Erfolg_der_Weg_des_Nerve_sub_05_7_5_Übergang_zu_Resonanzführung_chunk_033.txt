@@ -1,0 +1,1 @@
+Atemrhythmus, Muskeltonus, Blickfeld, Herzrate und Körperweite senden Signale aus, die in Millisekunden gelesen werden

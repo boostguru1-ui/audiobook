@@ -1,0 +1,3 @@
+Atemzug für Atemzug. Mikro für Mikro. Kleine Entscheidungen
+Entscheidung = State-Impuls
+Jede Entscheidung, egal wie klein, ist ein State-Impuls.

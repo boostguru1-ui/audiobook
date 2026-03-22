@@ -1,0 +1,2 @@
+Ein regulierter State kontrolliert nicht – er ermöglicht Selbstständigkeit. Echte Hilfe reguliert
+Echte Hilfe ist ein Zustand, kein Verhalten. Sie entsteht aus einem regulierten State – aus einem Körper, der sich selbst halten kann, ohne den anderen halten zu müssen.

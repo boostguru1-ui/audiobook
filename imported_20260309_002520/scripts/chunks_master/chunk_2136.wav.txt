@@ -1,0 +1,1 @@
+Stress baut sich im Tagesverlauf nicht plötzlich auf, sondern in kleinen Schüben. Wenn diese Schübe immer wieder unterbrochen werden, entsteht kein chronischer Stresszustand. Das System bleibt flexibel.

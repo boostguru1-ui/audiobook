@@ -1,0 +1,1 @@
+Strategie ohne State ist wie ein Kompass ohne Boden. Erst wenn der State stimmt, wird Strategie lebendig. Dann entsteht eine natürliche Bewegung, die nicht künstlich erzeugt werden muss.

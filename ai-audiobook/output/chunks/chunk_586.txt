@@ -1,0 +1,4 @@
+State schlägt Worte.
+State schlägt Charakter.
+State schlägt Logik.
+Immer.

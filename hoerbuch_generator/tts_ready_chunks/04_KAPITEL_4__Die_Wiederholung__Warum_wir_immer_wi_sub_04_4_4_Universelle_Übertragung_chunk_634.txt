@@ -1,0 +1,1 @@
+Erst wenn ein neuer Zustand stabil genug ist, kann ein altes Muster überschrieben werden

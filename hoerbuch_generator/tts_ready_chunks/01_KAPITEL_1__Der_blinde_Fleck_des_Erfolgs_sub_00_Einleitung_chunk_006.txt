@@ -1,0 +1,1 @@
+Die gängigste Erfolgslogik ist unvollständig, weil sie einen entscheidenden Faktor ignoriert: den inneren Zustand

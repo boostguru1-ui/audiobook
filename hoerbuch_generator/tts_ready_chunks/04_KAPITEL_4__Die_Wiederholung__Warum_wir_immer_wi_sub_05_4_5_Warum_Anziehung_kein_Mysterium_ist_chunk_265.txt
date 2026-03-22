@@ -1,0 +1,1 @@
+All diese Signale sind Zustand-Ausdrücke, nicht Inhalte

@@ -1,0 +1,1 @@
+Dieselbe Strategie kann in zwei Zustands völlig unterschiedliche Ergebnisse erzeugen. Erfolg ist also kein methodisches Problem, sondern ein Zustandsproblem. Strategie ohne Zustand ist wie ein Kompass ohne Boden.

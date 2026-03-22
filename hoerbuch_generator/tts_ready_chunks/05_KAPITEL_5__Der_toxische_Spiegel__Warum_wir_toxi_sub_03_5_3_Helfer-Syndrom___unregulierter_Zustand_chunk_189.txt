@@ -1,0 +1,1 @@
+Die Zustand-Mechanik bleibt im „On“-Modus hängen, bis sie irgendwann komplett abstürzt

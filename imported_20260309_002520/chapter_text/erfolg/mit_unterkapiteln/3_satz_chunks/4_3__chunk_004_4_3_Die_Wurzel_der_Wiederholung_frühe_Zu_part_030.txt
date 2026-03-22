@@ -1,0 +1,3 @@
+3  chunk 004 4 3 Die Wurzel der Wiederholung frühe Zu
+
+Wiederholung endet erst, wenn der Zustand sich ändert. Diese Beziehung war nicht mein Versagen. Sie war ein Spiegel.

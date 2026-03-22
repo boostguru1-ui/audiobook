@@ -1,0 +1,3 @@
+4  chunk 005 3 4 Die innere Landkarte Warum Spannung
+
+Die Lösung liegt in der Karte darunter. Wenn die Karte eng ist, wird Verhalten eng. Wenn die Karte weit ist, wird Verhalten weit.

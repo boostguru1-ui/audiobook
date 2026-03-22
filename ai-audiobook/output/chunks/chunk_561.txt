@@ -1,0 +1,6 @@
+Der fünfte Mechanismus ist Frequenzmatching im Vaguskomplex.
+Der ventrale Vagus reagiert besonders sensibel auf soziale Signale: Stimme, Mimik, Körpernähe und Rhythmus.
+Wenn jemand weich, reguliert und präsent wirkt, schaltet der Vagus beim Gegenüber schneller ein.
+Wenn jemand hart, hektisch oder unberechenbar wirkt, schaltet er ab.
+Diese Reaktion geschieht innerhalb von Millisekunden.
+Die State-Signatur eines Menschen beeinflusst also direkt die State-Signatur des anderen – unabhängig von Inhalt oder Absicht.

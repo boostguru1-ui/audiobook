@@ -1,0 +1,1 @@
+Der äußere „Typ“ ändert sich – das innere Muster bleibt gleich, bis sich der Zustand verändert

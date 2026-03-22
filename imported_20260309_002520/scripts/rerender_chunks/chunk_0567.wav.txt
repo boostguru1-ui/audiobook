@@ -1,0 +1,1 @@
+Der Körper bestimmt, welche Optionen verfügbar sind und welche als unmöglich erscheinen. Der Mensch trifft keine Entscheidungen im luftleeren Raum. Jede Entscheidung entsteht in einem State, und der State ist ein physischer Zustand.

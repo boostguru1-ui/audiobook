@@ -1,0 +1,1 @@
+Das Ergebnis ist ein Kreislauf: Instabilität erzeugt Aktion, Aktion erzeugt Belohnung, Belohnung stabilisiert den Retter — und wieder zurück

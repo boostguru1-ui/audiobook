@@ -1,0 +1,1 @@
+Wenn die Karte sich verändert, verändert sich der Zustand

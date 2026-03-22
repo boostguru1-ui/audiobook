@@ -1,0 +1,1248 @@
+2026-03-17 06:26:22,316 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 06:26:22,316 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:26:22,316 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:26:22,317 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 06:26:22,318 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 06:26:22,318 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 06:26:22,318 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 06:26:22,318 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 06:26:22,319 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 06:26:22,319 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 06:26:22,319 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 06:26:22,319 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 06:26:22,319 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 06:26:22,319 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 06:26:22,320 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 06:26:22,320 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 06:26:22,320 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 06:26:22,320 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 06:26:22,320 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 06:26:22,320 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 06:26:22,320 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 06:26:22,321 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 06:26:22,321 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 06:26:22,321 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 06:26:22,321 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 06:26:22,321 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 06:26:22,321 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 06:26:22,322 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 06:26:22,322 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 06:26:22,322 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 06:26:22,323 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 06:26:22,323 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 06:26:22,323 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 06:26:22,323 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 06:26:22,323 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 06:26:22,323 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 06:26:22,324 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 06:26:22,324 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 06:26:22,324 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 06:26:22,324 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 06:26:22,325 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 06:26:22,326 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 06:26:22,326 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 06:26:22,326 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 06:26:22,326 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 06:26:22,327 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 06:26:22,327 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 06:26:22,327 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 06:26:22,327 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 06:26:22,329 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 06:26:22,329 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 06:26:22,330 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 06:26:22,330 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 06:26:22,331 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 06:26:22,331 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 06:26:22,331 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 06:26:22,333 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 06:26:22,333 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 06:26:22,334 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 06:26:22,334 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 06:26:22,334 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 06:26:22,334 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 06:26:22,335 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 06:26:22,335 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 06:26:22,336 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 06:26:22,337 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 06:26:22,337 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 06:26:22,337 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 06:26:22,338 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 06:26:22,338 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 06:26:22,338 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 06:26:22,338 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 06:26:22,338 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 06:26:22,339 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 06:26:22,340 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 06:26:22,340 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 06:26:22,342 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 06:26:22,342 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 06:26:22,345 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 06:26:22,345 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 06:26:22,347 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 06:26:22,347 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 06:26:22,348 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 06:26:22,348 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 06:26:22,348 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 06:26:22,349 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 06:26:22,349 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 06:26:22,350 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 06:26:22,350 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 06:26:22,350 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 06:26:22,350 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 06:26:22,350 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 06:26:22,350 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 06:26:22,351 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 06:26:22,351 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 06:26:22,351 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 06:32:34,934 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 06:32:34,934 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:32:34,934 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:32:34,935 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 06:32:34,935 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 06:32:34,935 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 06:32:34,936 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 06:32:34,936 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 06:32:34,936 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 06:32:34,936 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 06:32:34,936 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 06:32:34,936 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 06:32:34,936 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 06:32:34,937 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 06:32:34,937 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 06:32:34,937 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 06:32:34,937 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 06:32:34,937 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 06:32:34,937 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 06:32:34,938 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 06:32:34,938 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 06:32:34,938 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 06:32:34,938 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 06:32:34,938 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 06:32:34,938 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 06:32:34,938 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 06:32:34,938 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 06:32:34,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 06:32:34,939 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 06:32:34,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 06:32:34,940 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 06:32:34,940 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 06:32:34,940 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 06:32:34,940 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 06:32:34,940 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 06:32:34,940 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 06:32:34,941 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 06:32:34,941 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 06:32:34,941 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 06:32:34,941 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 06:32:34,942 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 06:32:34,943 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 06:32:34,943 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 06:32:34,943 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 06:32:34,943 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 06:32:34,943 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 06:32:34,943 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 06:32:34,944 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 06:32:34,944 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 06:32:34,945 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 06:32:34,945 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 06:32:34,945 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 06:32:34,945 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 06:32:34,946 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 06:32:34,946 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 06:32:34,946 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 06:32:34,947 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 06:32:34,947 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 06:32:34,947 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 06:32:34,947 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 06:32:34,948 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 06:32:34,948 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 06:32:34,948 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 06:32:34,948 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 06:32:34,949 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 06:32:34,949 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 06:32:34,949 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 06:32:34,949 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 06:32:34,949 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 06:32:34,950 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 06:32:34,950 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 06:32:34,950 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 06:32:34,950 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 06:32:34,950 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 06:32:34,951 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 06:32:34,951 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 06:32:34,952 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 06:32:34,952 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 06:32:34,953 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 06:32:34,953 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 06:32:34,954 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 06:32:34,954 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 06:32:34,955 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 06:32:34,956 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 06:32:34,957 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 06:32:34,957 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 06:32:34,958 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 06:32:34,958 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 06:32:34,958 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 06:32:34,959 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 06:32:34,960 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 06:32:34,961 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 06:32:34,961 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 06:32:34,961 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 06:32:34,961 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 06:32:34,962 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 06:47:51,038 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 06:47:51,038 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:47:51,039 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 06:47:51,039 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 06:47:51,040 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 06:47:51,040 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 06:47:51,040 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 06:47:51,040 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 06:47:51,040 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 06:47:51,040 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 06:47:51,040 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 06:47:51,041 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 06:47:51,041 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 06:47:51,041 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 06:47:51,041 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 06:47:51,041 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 06:47:51,041 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 06:47:51,042 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 06:47:51,042 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 06:47:51,042 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 06:47:51,042 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 06:47:51,042 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 06:47:51,042 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 06:47:51,042 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 06:47:51,042 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 06:47:51,043 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 06:47:51,043 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 06:47:51,043 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 06:47:51,043 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 06:47:51,043 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 06:47:51,044 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 06:47:51,044 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 06:47:51,044 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 06:47:51,044 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 06:47:51,045 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 06:47:51,045 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 06:47:51,045 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 06:47:51,045 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 06:47:51,046 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 06:47:51,046 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 06:47:51,046 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 06:47:51,047 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 06:47:51,047 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 06:47:51,047 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 06:47:51,048 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 06:47:51,048 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 06:47:51,048 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 06:47:51,048 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 06:47:51,048 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 06:47:51,049 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 06:47:51,049 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 06:47:51,050 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 06:47:51,050 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 06:47:51,050 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 06:47:51,050 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 06:47:51,050 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 06:47:51,051 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 06:47:51,051 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 06:47:51,052 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 06:47:51,052 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 06:47:51,052 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 06:47:51,052 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 06:47:51,052 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 06:47:51,052 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 06:47:51,053 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 06:47:51,053 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 06:47:51,053 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 06:47:51,053 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 06:47:51,054 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 06:47:51,054 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 06:47:51,054 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 06:47:51,054 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 06:47:51,054 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 06:47:51,054 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 06:47:51,055 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 06:47:51,055 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 06:47:51,056 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 06:47:51,056 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 06:47:51,056 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 06:47:51,056 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 06:47:51,057 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 06:47:51,057 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 06:47:51,057 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 06:47:51,057 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 06:47:51,057 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 06:47:51,058 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 06:47:51,058 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 06:47:51,058 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 06:47:51,058 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 06:47:51,059 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 06:47:51,059 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 06:47:51,059 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 06:47:51,059 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 06:47:51,059 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 06:47:51,059 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 06:47:51,060 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 07:06:56,031 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 07:06:56,031 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:06:56,031 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:06:56,032 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 07:06:56,032 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 07:06:56,032 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 07:06:56,033 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 07:06:56,033 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 07:06:56,033 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 07:06:56,033 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 07:06:56,033 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 07:06:56,033 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 07:06:56,033 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 07:06:56,033 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 07:06:56,034 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 07:06:56,034 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 07:06:56,034 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 07:06:56,034 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 07:06:56,034 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 07:06:56,034 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 07:06:56,034 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 07:06:56,035 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 07:06:56,035 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 07:06:56,035 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 07:06:56,035 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 07:06:56,035 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 07:06:56,035 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 07:06:56,035 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 07:06:56,035 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 07:06:56,036 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 07:06:56,037 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 07:06:56,037 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 07:06:56,037 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 07:06:56,037 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 07:06:56,037 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 07:06:56,037 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 07:06:56,038 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 07:06:56,038 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 07:06:56,039 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 07:06:56,039 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 07:06:56,039 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 07:06:56,041 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 07:06:56,041 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 07:06:56,041 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 07:06:56,042 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 07:06:56,042 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 07:06:56,042 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 07:06:56,042 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 07:06:56,042 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 07:06:56,044 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 07:06:56,044 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 07:06:56,045 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 07:06:56,045 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 07:06:56,045 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 07:06:56,045 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 07:06:56,046 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 07:06:56,047 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 07:06:56,047 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 07:06:56,047 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 07:06:56,047 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 07:06:56,048 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 07:06:56,048 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 07:06:56,048 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 07:06:56,048 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 07:06:56,049 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 07:06:56,049 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 07:06:56,050 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 07:06:56,050 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 07:06:56,050 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 07:06:56,050 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 07:06:56,050 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 07:06:56,050 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 07:06:56,050 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 07:06:56,051 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 07:06:56,051 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 07:06:56,051 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 07:06:56,052 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 07:06:56,052 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 07:06:56,052 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 07:06:56,052 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 07:06:56,053 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 07:06:56,053 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 07:06:56,054 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 07:06:56,054 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 07:06:56,054 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 07:06:56,054 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 07:06:56,055 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 07:06:56,055 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 07:06:56,055 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 07:06:56,055 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 07:06:56,055 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 07:06:56,056 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 07:06:56,056 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 07:06:56,056 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 07:06:56,057 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 07:06:56,057 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 07:17:06,740 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 07:17:06,740 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:17:06,740 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:17:06,741 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 07:17:06,741 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 07:17:06,741 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 07:17:06,742 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 07:17:06,742 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 07:17:06,742 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 07:17:06,742 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 07:17:06,742 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 07:17:06,742 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 07:17:06,743 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 07:17:06,743 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 07:17:06,743 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 07:17:06,743 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 07:17:06,743 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 07:17:06,743 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 07:17:06,744 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 07:17:06,744 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 07:17:06,744 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 07:17:06,744 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 07:17:06,744 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 07:17:06,744 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 07:17:06,744 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 07:17:06,745 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 07:17:06,745 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 07:17:06,745 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 07:17:06,745 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 07:17:06,745 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 07:17:06,746 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 07:17:06,746 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 07:17:06,746 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 07:17:06,746 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 07:17:06,746 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 07:17:06,747 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 07:17:06,747 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 07:17:06,747 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 07:17:06,747 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 07:17:06,748 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 07:17:06,748 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 07:17:06,749 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 07:17:06,749 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 07:17:06,749 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 07:17:06,749 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 07:17:06,749 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 07:17:06,749 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 07:17:06,750 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 07:17:06,750 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 07:17:06,751 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 07:17:06,751 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 07:17:06,751 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 07:17:06,751 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 07:17:06,752 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 07:17:06,752 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 07:17:06,752 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 07:17:06,752 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 07:17:06,753 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 07:17:06,753 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 07:17:06,753 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 07:17:06,753 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 07:17:06,753 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 07:17:06,754 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 07:17:06,754 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 07:17:06,754 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 07:17:06,755 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 07:17:06,755 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 07:17:06,755 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 07:17:06,755 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 07:17:06,755 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 07:17:06,755 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 07:17:06,756 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 07:17:06,756 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 07:17:06,756 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 07:17:06,757 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 07:17:06,757 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 07:17:06,757 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 07:17:06,757 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 07:17:06,757 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 07:17:06,757 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 07:17:06,758 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 07:17:06,758 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 07:17:06,758 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 07:17:06,758 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 07:17:06,759 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 07:17:06,760 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 07:17:06,760 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 07:17:06,760 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 07:17:06,760 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 07:17:06,761 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 07:17:06,761 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 07:17:06,761 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 07:17:06,761 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 07:17:06,762 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 07:17:06,762 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 07:17:06,762 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 07:28:31,462 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 07:28:31,462 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:28:31,463 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:28:31,464 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 07:28:31,465 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 07:28:31,465 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 07:28:31,465 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 07:28:31,466 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 07:28:31,466 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 07:28:31,466 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 07:28:31,466 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 07:28:31,466 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 07:28:31,466 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 07:28:31,466 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 07:28:31,466 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 07:28:31,466 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 07:28:31,466 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 07:28:31,467 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 07:28:31,467 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 07:28:31,467 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 07:28:31,467 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 07:28:31,468 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 07:28:31,468 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 07:28:31,468 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 07:28:31,468 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 07:28:31,468 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 07:28:31,468 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 07:28:31,468 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 07:28:31,468 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 07:28:31,468 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 07:28:31,470 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 07:28:31,470 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 07:28:31,470 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 07:28:31,470 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 07:28:31,470 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 07:28:31,470 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 07:28:31,471 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 07:28:31,471 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 07:28:31,471 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 07:28:31,471 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 07:28:31,471 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 07:28:31,473 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 07:28:31,473 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 07:28:31,473 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 07:28:31,473 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 07:28:31,473 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 07:28:31,474 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 07:28:31,474 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 07:28:31,474 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 07:28:31,476 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 07:28:31,476 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 07:28:31,476 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 07:28:31,476 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 07:28:31,476 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 07:28:31,476 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 07:28:31,477 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 07:28:31,478 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 07:28:31,478 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 07:28:31,480 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 07:28:31,480 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 07:28:31,480 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 07:28:31,480 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 07:28:31,480 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 07:28:31,480 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 07:28:31,481 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 07:28:31,482 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 07:28:31,482 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 07:28:31,482 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 07:28:31,483 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 07:28:31,483 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 07:28:31,483 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 07:28:31,483 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 07:28:31,483 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 07:28:31,483 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 07:28:31,485 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 07:28:31,485 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 07:28:31,486 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 07:28:31,486 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 07:28:31,487 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 07:28:31,487 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 07:28:31,487 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 07:28:31,487 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 07:28:31,488 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 07:28:31,488 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 07:28:31,488 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 07:28:31,490 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 07:28:31,490 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 07:28:31,490 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 07:28:31,490 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 07:28:31,491 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 07:28:31,491 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 07:28:31,491 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 07:28:31,491 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 07:28:31,492 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 07:28:31,493 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 07:28:31,493 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 07:49:56,621 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 07:49:56,621 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:49:56,621 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 07:49:56,622 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 07:49:56,622 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 07:49:56,622 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 07:49:56,622 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 07:49:56,622 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 07:49:56,623 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 07:49:56,623 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 07:49:56,623 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 07:49:56,623 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 07:49:56,623 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 07:49:56,623 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 07:49:56,623 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 07:49:56,623 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 07:49:56,623 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 07:49:56,624 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 07:49:56,624 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 07:49:56,624 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 07:49:56,624 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 07:49:56,624 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 07:49:56,625 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 07:49:56,625 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 07:49:56,625 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 07:49:56,625 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 07:49:56,625 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 07:49:56,625 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 07:49:56,625 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 07:49:56,626 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 07:49:56,627 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 07:49:56,627 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 07:49:56,627 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 07:49:56,627 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 07:49:56,627 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 07:49:56,628 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 07:49:56,628 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 07:49:56,628 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 07:49:56,629 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 07:49:56,629 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 07:49:56,629 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 07:49:56,630 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 07:49:56,630 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 07:49:56,630 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 07:49:56,631 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 07:49:56,631 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 07:49:56,631 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 07:49:56,631 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 07:49:56,631 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 07:49:56,633 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 07:49:56,633 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 07:49:56,634 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 07:49:56,634 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 07:49:56,634 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 07:49:56,634 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 07:49:56,634 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 07:49:56,635 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 07:49:56,635 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 07:49:56,636 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 07:49:56,636 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 07:49:56,636 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 07:49:56,636 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 07:49:56,637 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 07:49:56,637 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 07:49:56,637 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 07:49:56,638 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 07:49:56,638 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 07:49:56,638 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 07:49:56,638 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 07:49:56,639 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 07:49:56,639 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 07:49:56,639 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 07:49:56,639 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 07:49:56,639 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 07:49:56,640 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 07:49:56,640 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 07:49:56,641 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 07:49:56,641 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 07:49:56,641 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 07:49:56,641 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 07:49:56,642 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 07:49:56,642 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 07:49:56,642 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 07:49:56,642 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 07:49:56,643 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 07:49:56,643 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 07:49:56,643 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 07:49:56,643 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 07:49:56,643 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 07:49:56,644 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 07:49:56,644 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 07:49:56,644 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 07:49:56,644 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 07:49:56,645 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 07:49:56,645 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 07:49:56,645 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 12:21:03,934 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 12:21:03,935 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:21:03,935 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:21:03,936 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 12:21:03,936 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 12:21:03,936 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 12:21:03,937 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 12:21:03,937 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 12:21:03,937 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 12:21:03,937 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 12:21:03,937 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 12:21:03,937 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 12:21:03,938 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 12:21:03,938 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 12:21:03,938 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 12:21:03,938 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 12:21:03,938 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 12:21:03,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 12:21:03,939 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 12:21:03,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 12:21:03,939 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 12:21:03,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 12:21:03,939 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 12:21:03,939 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 12:21:03,939 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 12:21:03,940 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 12:21:03,940 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 12:21:03,940 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 12:21:03,940 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 12:21:03,940 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 12:21:03,941 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 12:21:03,941 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 12:21:03,942 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 12:21:03,942 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 12:21:03,942 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 12:21:03,942 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 12:21:03,942 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 12:21:03,943 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 12:21:03,943 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 12:21:03,943 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 12:21:03,943 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 12:21:03,944 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 12:21:03,944 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 12:21:03,945 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 12:21:03,945 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 12:21:03,945 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 12:21:03,945 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 12:21:03,945 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 12:21:03,945 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 12:21:03,948 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 12:21:03,948 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 12:21:03,950 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 12:21:03,950 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 12:21:03,951 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 12:21:03,951 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 12:21:03,952 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 12:21:03,956 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 12:21:03,956 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 12:21:03,956 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 12:21:03,956 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 12:21:03,957 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 12:21:03,957 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 12:21:03,958 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 12:21:03,958 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 12:21:03,958 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 12:21:03,959 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 12:21:03,959 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 12:21:03,959 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 12:21:03,959 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 12:21:03,960 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 12:21:03,960 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 12:21:03,960 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 12:21:03,960 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 12:21:03,960 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 12:21:03,962 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 12:21:03,962 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 12:21:03,965 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 12:21:03,966 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 12:21:03,967 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 12:21:03,968 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 12:21:03,968 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 12:21:03,968 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 12:21:03,969 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 12:21:03,969 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 12:21:03,971 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 12:21:03,973 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 12:21:03,973 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 12:21:03,974 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 12:21:03,974 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 12:21:03,974 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 12:21:03,974 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 12:21:03,975 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 12:21:03,975 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 12:21:03,975 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 12:21:03,975 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 12:21:03,975 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 12:24:32,843 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 12:24:32,843 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:24:32,843 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:24:32,844 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 12:24:32,844 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 12:24:32,844 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 12:24:32,844 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 12:24:32,845 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 12:24:32,845 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 12:24:32,845 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 12:24:32,845 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 12:24:32,845 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 12:24:32,845 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 12:24:32,845 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 12:24:32,846 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 12:24:32,846 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 12:24:32,846 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 12:24:32,846 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 12:24:32,846 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 12:24:32,846 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 12:24:32,846 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 12:24:32,847 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 12:24:32,847 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 12:24:32,847 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 12:24:32,847 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 12:24:32,847 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 12:24:32,847 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 12:24:32,847 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 12:24:32,847 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 12:24:32,848 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 12:24:32,849 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 12:24:32,849 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 12:24:32,849 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 12:24:32,849 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 12:24:32,849 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 12:24:32,849 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 12:24:32,850 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 12:24:32,850 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 12:24:32,850 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 12:24:32,850 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 12:24:32,851 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 12:24:32,852 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 12:24:32,852 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 12:24:32,852 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 12:24:32,852 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 12:24:32,853 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 12:24:32,853 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 12:24:32,853 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 12:24:32,853 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 12:24:32,854 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 12:24:32,854 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 12:24:32,855 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 12:24:32,855 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 12:24:32,855 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 12:24:32,855 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 12:24:32,855 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 12:24:32,856 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 12:24:32,856 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 12:24:32,856 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 12:24:32,856 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 12:24:32,857 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 12:24:32,857 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 12:24:32,857 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 12:24:32,857 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 12:24:32,857 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 12:24:32,858 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 12:24:32,858 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 12:24:32,858 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 12:24:32,858 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 12:24:32,858 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 12:24:32,858 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 12:24:32,859 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 12:24:32,859 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 12:24:32,859 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 12:24:32,860 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 12:24:32,860 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 12:24:32,860 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 12:24:32,860 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 12:24:32,861 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 12:24:32,861 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 12:24:32,861 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 12:24:32,861 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 12:24:32,861 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 12:24:32,862 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 12:24:32,862 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 12:24:32,862 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 12:24:32,862 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 12:24:32,863 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 12:24:32,863 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 12:24:32,863 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 12:24:32,863 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 12:24:32,863 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 12:24:32,863 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 12:24:32,864 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 12:24:32,864 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 12:24:32,864 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 12:27:14,000 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 12:27:14,000 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:27:14,000 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 12:27:14,001 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 12:27:14,002 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 12:27:14,002 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 12:27:14,002 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 12:27:14,002 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 12:27:14,002 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 12:27:14,002 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 12:27:14,002 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 12:27:14,002 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 12:27:14,003 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 12:27:14,003 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 12:27:14,003 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 12:27:14,003 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 12:27:14,003 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 12:27:14,003 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 12:27:14,003 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 12:27:14,004 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 12:27:14,004 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 12:27:14,004 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 12:27:14,004 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 12:27:14,004 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 12:27:14,004 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 12:27:14,004 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 12:27:14,004 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 12:27:14,005 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 12:27:14,005 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 12:27:14,005 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 12:27:14,006 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 12:27:14,006 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 12:27:14,006 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 12:27:14,006 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 12:27:14,006 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 12:27:14,006 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 12:27:14,006 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 12:27:14,006 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 12:27:14,007 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 12:27:14,007 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 12:27:14,007 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 12:27:14,008 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 12:27:14,008 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 12:27:14,008 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 12:27:14,008 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 12:27:14,009 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 12:27:14,009 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 12:27:14,009 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 12:27:14,009 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 12:27:14,010 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 12:27:14,010 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 12:27:14,010 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 12:27:14,010 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 12:27:14,011 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 12:27:14,011 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 12:27:14,011 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 12:27:14,012 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 12:27:14,012 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 12:27:14,012 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 12:27:14,012 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 12:27:14,013 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 12:27:14,013 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 12:27:14,013 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 12:27:14,013 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 12:27:14,014 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 12:27:14,014 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 12:27:14,014 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 12:27:14,014 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 12:27:14,014 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 12:27:14,015 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 12:27:14,015 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 12:27:14,015 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 12:27:14,015 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 12:27:14,015 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 12:27:14,016 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 12:27:14,016 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 12:27:14,016 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 12:27:14,016 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 12:27:14,017 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 12:27:14,017 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 12:27:14,017 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 12:27:14,017 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 12:27:14,017 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 12:27:14,017 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 12:27:14,018 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 12:27:14,018 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 12:27:14,018 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 12:27:14,018 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 12:27:14,018 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 12:27:14,019 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 12:27:14,019 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 12:27:14,019 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 12:27:14,019 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 12:27:14,019 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 12:27:14,020 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 12:27:14,020 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 13:07:56,860 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 13:07:56,860 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 13:07:56,860 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 13:07:56,862 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 13:07:56,863 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 13:07:56,863 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 13:07:56,863 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 13:07:56,863 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 13:07:56,864 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 13:07:56,864 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 13:07:56,864 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 13:07:56,864 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 13:07:56,864 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 13:07:56,864 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 13:07:56,864 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 13:07:56,864 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 13:07:56,865 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 13:07:56,865 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 13:07:56,865 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 13:07:56,865 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 13:07:56,865 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 13:07:56,865 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 13:07:56,865 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 13:07:56,866 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 13:07:56,866 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 13:07:56,866 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 13:07:56,866 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 13:07:56,866 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 13:07:56,866 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 13:07:56,866 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 13:07:56,867 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 13:07:56,867 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 13:07:56,867 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 13:07:56,867 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 13:07:56,867 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 13:07:56,867 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 13:07:56,868 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 13:07:56,868 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 13:07:56,868 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 13:07:56,868 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 13:07:56,868 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 13:07:56,869 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 13:07:56,869 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 13:07:56,869 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 13:07:56,869 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 13:07:56,870 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 13:07:56,870 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 13:07:56,870 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 13:07:56,870 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 13:07:56,871 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 13:07:56,871 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 13:07:56,872 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 13:07:56,872 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 13:07:56,872 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 13:07:56,872 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 13:07:56,872 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 13:07:56,873 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 13:07:56,873 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 13:07:56,874 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 13:07:56,874 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 13:07:56,874 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 13:07:56,874 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 13:07:56,874 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 13:07:56,875 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 13:07:56,875 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 13:07:56,875 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 13:07:56,875 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 13:07:56,875 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 13:07:56,875 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 13:07:56,876 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 13:07:56,876 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 13:07:56,876 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 13:07:56,876 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 13:07:56,876 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 13:07:56,877 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 13:07:56,877 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 13:07:56,877 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 13:07:56,877 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 13:07:56,877 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 13:07:56,877 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 13:07:56,878 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 13:07:56,878 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 13:07:56,878 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 13:07:56,878 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 13:07:56,879 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 13:07:56,879 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 13:07:56,879 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 13:07:56,879 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 13:07:56,879 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 13:07:56,880 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 13:07:56,880 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 13:07:56,880 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 13:07:56,880 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 13:07:56,880 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 13:07:56,880 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 13:07:56,880 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 14:24:15,220 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 14:24:15,221 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 14:24:15,221 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 14:24:15,222 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 14:24:15,223 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 14:24:15,223 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 14:24:15,223 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 14:24:15,223 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 14:24:15,224 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 14:24:15,224 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 14:24:15,224 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 14:24:15,224 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 14:24:15,224 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 14:24:15,224 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 14:24:15,224 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 14:24:15,224 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 14:24:15,224 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 14:24:15,225 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 14:24:15,225 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 14:24:15,226 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 14:24:15,226 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 14:24:15,226 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 14:24:15,226 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 14:24:15,226 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 14:24:15,226 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 14:24:15,228 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 14:24:15,228 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 14:24:15,228 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 14:24:15,228 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 14:24:15,229 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 14:24:15,229 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 14:24:15,229 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 14:24:15,229 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 14:24:15,230 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 14:24:15,230 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 14:24:15,230 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 14:24:15,232 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 14:24:15,233 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 14:24:15,233 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 14:24:15,233 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 14:24:15,233 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 14:24:15,233 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 14:24:15,234 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 14:24:15,234 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 14:24:15,235 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 14:24:15,235 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 14:24:15,236 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 14:24:15,236 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 14:24:15,236 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 14:24:15,236 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 14:24:15,236 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 14:24:15,239 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 14:24:15,239 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 14:24:15,240 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 14:24:15,240 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 14:24:15,240 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 14:24:15,240 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 14:24:15,241 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 14:24:15,241 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 14:24:15,241 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 14:24:15,244 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 14:24:15,244 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 14:24:15,244 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 14:24:15,244 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 14:24:15,245 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 14:24:15,245 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 14:24:15,246 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 14:24:15,246 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 14:24:15,246 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 14:24:15,248 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 14:24:15,248 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 14:24:15,249 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 14:24:15,249 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 14:24:15,250 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 14:24:15,250 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 14:24:15,250 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 14:24:15,250 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 14:24:15,251 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 14:24:15,251 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 14:24:15,251 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 14:24:15,252 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 14:24:15,252 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 14:24:15,253 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 14:24:15,253 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 14:24:15,253 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 14:24:15,253 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 14:24:15,254 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 14:24:15,254 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 14:24:15,254 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 14:24:15,255 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 14:24:15,255 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.
+2026-03-17 15:28:51,412 - INFO - Starte Unterkapitel-Aufteilung von Kommandozeile.
+2026-03-17 15:28:51,413 - INFO - 🚀 Starte Unterkapitel-Aufteilung für Input: /home/murat/ai-company/projects/hoerbuch_generator/chapters_text, Output: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 15:28:51,413 - INFO - Output-Ordner für Unterkapitel: /home/murat/ai-company/projects/hoerbuch_generator/subchapters_text
+2026-03-17 15:28:51,414 - INFO - SUCCESS: Unterkapitel gespeichert: 00_Einleitung_sub_00_Einleitung.txt
+2026-03-17 15:28:51,414 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_00_Einleitung.txt
+2026-03-17 15:28:51,414 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.1 Warum Erfolg nicht dort beginnt, wo wir glauben
+2026-03-17 15:28:51,414 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_01_1_1_Warum_Erfolg_nicht_dort_beginnt__wo_wir_glaube.txt
+2026-03-17 15:28:51,414 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.2 Warum Wissen allein nicht reicht
+2026-03-17 15:28:51,414 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_02_1_2_Warum_Wissen_allein_nicht_reicht.txt
+2026-03-17 15:28:51,415 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.3 Der Unterschied zwischen „ich weiß es“ und „ich kann es“
+2026-03-17 15:28:51,415 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_03_1_3_Der_Unterschied_zwischen__ich_weiß_es__und__ic.txt
+2026-03-17 15:28:51,415 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.4 Mikro-Geschichte: Außenseiter – Wenn der Zustand die Welt klein macht
+2026-03-17 15:28:51,415 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_04_1_4_Mikro-Geschichte__Außenseiter___Wenn_der_Zusta.txt
+2026-03-17 15:28:51,415 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.5 Der universelle Mechanismus: Stress, Wahrnehmungsfilter und Survival Mode
+2026-03-17 15:28:51,415 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_05_1_5_Der_universelle_Mechanismus__Stress__Wahrnehmu.txt
+2026-03-17 15:28:51,415 - INFO - Unterkapitel erkannt in 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs.txt: 1.6 Wenn Denken nicht mehr führt
+2026-03-17 15:28:51,415 - INFO - SUCCESS: Unterkapitel gespeichert: 01_KAPITEL_1__Der_blinde_Fleck_des_Erfolgs_sub_06_1_6_Wenn_Denken_nicht_mehr_führt.txt
+2026-03-17 15:28:51,416 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_00_Einleitung.txt
+2026-03-17 15:28:51,416 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.1 Warum Bestätigung Identität formt
+2026-03-17 15:28:51,416 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_01_2_1_Warum_Bestätigung_Identität_formt.txt
+2026-03-17 15:28:51,416 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.2 Der unsichtbare Wert eines „Gut gemacht“
+2026-03-17 15:28:51,416 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_02_2_2_Der_unsichtbare_Wert_eines__Gut_gemacht_.txt
+2026-03-17 15:28:51,416 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.3 Mikro-Geschichte: Der erste Kampfsportmoment
+2026-03-17 15:28:51,416 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_03_2_3_Mikro-Geschichte__Der_erste_Kampfsportmoment.txt
+2026-03-17 15:28:51,416 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.4 Universelle Übertragung: Sport, Schule, Arbeit, Familie
+2026-03-17 15:28:51,416 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_04_2_4_Universelle_Übertragung__Sport__Schule__Arbeit.txt
+2026-03-17 15:28:51,416 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.5 Warum manche Menschen im richtigen Umfeld „aufblühen“
+2026-03-17 15:28:51,417 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_05_2_5_Warum_manche_Menschen_im_richtigen_Umfeld__auf.txt
+2026-03-17 15:28:51,417 - INFO - Unterkapitel erkannt in 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_entsteht.txt: 2.6 Übergang zu Kapitel 3
+2026-03-17 15:28:51,417 - INFO - SUCCESS: Unterkapitel gespeichert: 02_KAPITEL_2__Der_erste_Spiegel__Wie_Identität_ent_sub_06_2_6_Übergang_zu_Kapitel_3.txt
+2026-03-17 15:28:51,417 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_00_Einleitung.txt
+2026-03-17 15:28:51,417 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.1 Warum der Körper das Verhalten bestimmt
+2026-03-17 15:28:51,418 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_01_3_1_Warum_der_Körper_das_Verhalten_bestimmt.txt
+2026-03-17 15:28:51,418 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.2 Die drei Gehirne – Kopf, Herz, Bauch
+2026-03-17 15:28:51,418 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_02_3_2_Die_drei_Gehirne___Kopf__Herz__Bauch.txt
+2026-03-17 15:28:51,418 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.3 Mikro-Geschichte: Begegnung mit dem japanischen Meister
+2026-03-17 15:28:51,418 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_03_3_3_Mikro-Geschichte__Begegnung_mit_dem_japanische.txt
+2026-03-17 15:28:51,418 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.4 Die innere Landkarte – Warum Spannung bestimmt, was wir wahrnehmen
+2026-03-17 15:28:51,419 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_04_3_4_Die_innere_Landkarte___Warum_Spannung_bestimmt.txt
+2026-03-17 15:28:51,419 - INFO - Unterkapitel erkannt in 03_KAPITEL_3__Die_Architektur_des_Zustands.txt: 3.5 Die kleine Erdkugel-Meditation
+2026-03-17 15:28:51,419 - INFO - SUCCESS: Unterkapitel gespeichert: 03_KAPITEL_3__Die_Architektur_des_Zustands_sub_05_3_5_Die_kleine_Erdkugel-Meditation.txt
+2026-03-17 15:28:51,421 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_00_Einleitung.txt
+2026-03-17 15:28:51,421 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.1 Warum Muster universell sind
+2026-03-17 15:28:51,421 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_01_4_1_Warum_Muster_universell_sind.txt
+2026-03-17 15:28:51,421 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.2 Cortisol, Adrenalin & das toxische Selbst
+2026-03-17 15:28:51,421 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_02_4_2_Cortisol__Adrenalin___das_toxische_Selbst.txt
+2026-03-17 15:28:51,421 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.3 Die Wurzel der Wiederholung: frühe Zustand-Prägungen
+2026-03-17 15:28:51,422 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_03_4_3_Die_Wurzel_der_Wiederholung__frühe_Zustand-Prä.txt
+2026-03-17 15:28:51,422 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.4 Universelle Übertragung
+2026-03-17 15:28:51,424 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_04_4_4_Universelle_Übertragung.txt
+2026-03-17 15:28:51,424 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.5 Warum Anziehung kein Mysterium ist
+2026-03-17 15:28:51,424 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_05_4_5_Warum_Anziehung_kein_Mysterium_ist.txt
+2026-03-17 15:28:51,424 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.6 Abschluss: „Nicht Menschen wiederholen sich – Zustands wiederholen sich
+2026-03-17 15:28:51,425 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_06_4_6_Abschluss___Nicht_Menschen_wiederholen_sich___.txt
+2026-03-17 15:28:51,425 - INFO - Unterkapitel erkannt in 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wieder_dieselben_Fehler_machen.txt: 4.7 Übergang zu Kapitel 5
+2026-03-17 15:28:51,425 - INFO - SUCCESS: Unterkapitel gespeichert: 04_KAPITEL_4__Die_Wiederholung__Warum_wir_immer_wi_sub_07_4_7_Übergang_zu_Kapitel_5.txt
+2026-03-17 15:28:51,426 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_00_Einleitung.txt
+2026-03-17 15:28:51,426 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.1 Warum unser Nervensystem nach vertrauter Chemie sucht
+2026-03-17 15:28:51,426 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_01_5_1_Warum_unser_Nervensystem_nach_vertrauter_Chemi.txt
+2026-03-17 15:28:51,426 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.2 Mikro-Geschichte: Wiederholung in Beziehungen
+2026-03-17 15:28:51,427 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_02_5_2_Mikro-Geschichte__Wiederholung_in_Beziehungen.txt
+2026-03-17 15:28:51,427 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.3 Helfer-Syndrom = unregulierter Zustand
+2026-03-17 15:28:51,427 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_03_5_3_Helfer-Syndrom___unregulierter_Zustand.txt
+2026-03-17 15:28:51,427 - INFO - Unterkapitel erkannt in 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxisch_anziehen_wenn_wir_toxisch_sind.txt: 5.4 Warum wir toxisch werden, wenn wir toxisch sind –
+2026-03-17 15:28:51,428 - INFO - SUCCESS: Unterkapitel gespeichert: 05_KAPITEL_5__Der_toxische_Spiegel__Warum_wir_toxi_sub_04_5_4_Warum_wir_toxisch_werden__wenn_wir_toxisch_sin.txt
+2026-03-17 15:28:51,428 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_00_Einleitung.txt
+2026-03-17 15:28:51,428 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.1 Der biologische Zusammenbruch
+2026-03-17 15:28:51,428 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_01_6_1_Der_biologische_Zusammenbruch.txt
+2026-03-17 15:28:51,428 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.2 Psychologische Dynamik
+2026-03-17 15:28:51,429 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_02_6_2_Psychologische_Dynamik.txt
+2026-03-17 15:28:51,429 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.3 Der emotionale Kern
+2026-03-17 15:28:51,429 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_03_6_3_Der_emotionale_Kern.txt
+2026-03-17 15:28:51,429 - INFO - Unterkapitel erkannt in 06_Kapitel_6__Der_Kollaps.txt: 6.4 Der Weg heraus
+2026-03-17 15:28:51,429 - INFO - SUCCESS: Unterkapitel gespeichert: 06_Kapitel_6__Der_Kollaps_sub_04_6_4_Der_Weg_heraus.txt
+2026-03-17 15:28:51,430 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_00_Einleitung.txt
+2026-03-17 15:28:51,430 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.1 Die Logik des Mikro-Erfolgs
+2026-03-17 15:28:51,431 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_01_7_1_Die_Logik_des_Mikro-Erfolgs.txt
+2026-03-17 15:28:51,431 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.2 Morgen-Mikrorituale
+2026-03-17 15:28:51,432 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_02_7_2_Morgen-Mikrorituale.txt
+2026-03-17 15:28:51,432 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.3 Mikro-Handlungen im Alltag
+2026-03-17 15:28:51,432 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_03_7_3_Mikro-Handlungen_im_Alltag.txt
+2026-03-17 15:28:51,432 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.4 Die Biologie des Mikro-Erfolgs
+2026-03-17 15:28:51,433 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_04_7_4_Die_Biologie_des_Mikro-Erfolgs.txt
+2026-03-17 15:28:51,433 - INFO - Unterkapitel erkannt in 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nervensystems_ist.txt: 7.5 Übergang zu Resonanzführung
+2026-03-17 15:28:51,433 - INFO - SUCCESS: Unterkapitel gespeichert: 07_Kapitel_7__Warum_Mikro-Erfolg_der_Weg_des_Nerve_sub_05_7_5_Übergang_zu_Resonanzführung.txt
+2026-03-17 15:28:51,433 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_00_Einleitung.txt
+2026-03-17 15:28:51,433 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.1 Das individuelle Feld – Wie ein einzelner Zustand Realität formt
+2026-03-17 15:28:51,433 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_01_8_1_Das_individuelle_Feld___Wie_ein_einzelner_Zust.txt
+2026-03-17 15:28:51,433 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.2 Begegnung als Frequenzabgleich
+2026-03-17 15:28:51,434 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_02_8_2_Begegnung_als_Frequenzabgleich.txt
+2026-03-17 15:28:51,434 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.3 Das soziale Feld: Gruppen folgen Resonanz, nicht Konzepten
+2026-03-17 15:28:51,434 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_03_8_3_Das_soziale_Feld__Gruppen_folgen_Resonanz__nic.txt
+2026-03-17 15:28:51,434 - INFO - Unterkapitel erkannt in 08_Kapitel_8__Resonanzfeld_Mensch.txt: 8.4 Das kollektive Feld
+2026-03-17 15:28:51,434 - INFO - SUCCESS: Unterkapitel gespeichert: 08_Kapitel_8__Resonanzfeld_Mensch_sub_04_8_4_Das_kollektive_Feld.txt
+2026-03-17 15:28:51,434 - INFO - SUCCESS: Unterkapitel gespeichert: 09_Epilog__Die_stille_Macht_der_inneren_Weite_sub_00_Einleitung.txt
+2026-03-17 15:28:51,434 - INFO - 🏁 Unterkapitel-Aufteilung beendet. 10 Dateien verarbeitet, 51 Unterkapitel erstellt.

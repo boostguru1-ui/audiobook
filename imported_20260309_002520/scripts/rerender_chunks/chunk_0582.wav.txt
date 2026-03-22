@@ -1,0 +1,1 @@
+Der erweiterte State zu Flow, Präzision und authentischem Ausdruck. Verhalten ist die Oberfläche dieser tiefen Zustände. Jeder State hat seine eigenen Verhaltensformen, seine eigenen Trigger, seine eigene Art der Weltinterpretation.

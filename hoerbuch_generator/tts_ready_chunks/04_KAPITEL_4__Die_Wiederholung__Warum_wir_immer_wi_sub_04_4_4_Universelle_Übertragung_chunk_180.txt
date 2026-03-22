@@ -1,0 +1,1 @@
+Deshalb ist Zustand-Matching nicht nur ein Phänomen, sondern ein Strukturprinzip

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Hörbuch Studio</title>
+</head>
+
+<body>
+
+<h1>AI Hörbuch Studio</h1>
+
+<h3>Dateien auswählen:</h3>
+<div id="fileList"></div>
+
+<br>
+
+<button onclick="runVeredler()">Veredler starten</button>
+<button onclick="runTTSReady()">TTS Ready bauen</button>
+
+<br><br>
+
+<h3>Logs:</h3>
+<pre id="logs"></pre>
+
+<script>
+
+// -----------------------------
+// Dateien laden (Checkboxen)
+// -----------------------------
+async function loadFiles() {
+    const res = await fetch('/files');
+    const files = await res.json();
+
+    const container = document.getElementById('fileList');
+    container.innerHTML = "";
+
+    files.forEach(file => {
+        const div = document.createElement("div");
+
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.value = file;
+
+        const label = document.createElement("label");
+        label.textContent = " " + file;
+
+        div.appendChild(checkbox);
+        div.appendChild(label);
+
+        container.appendChild(div);
+    });
+}
+
+// -----------------------------
+// Auswahl holen
+// -----------------------------
+function getSelectedFiles() {
+    const checkboxes = document.querySelectorAll("#fileList input:checked");
+    return Array.from(checkboxes).map(cb => cb.value);
+}
+
+// -----------------------------
+// Veredler starten
+// -----------------------------
+function runVeredler() {
+    const files = getSelectedFiles();
+
+    fetch('/run_veredler', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ files: files })
+    });
+}
+
+// -----------------------------
+// TTS Ready starten
+// -----------------------------
+function runTTSReady() {
+    const files = getSelectedFiles();
+
+    fetch('/run_tts_ready', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ files: files })
+    });
+}
+
+// -----------------------------
+// Logs aktualisieren
+// -----------------------------
+async function updateLogs() {
+    const res = await fetch('/logs');
+    const data = await res.json();
+    document.getElementById('logs').textContent = data.join('');
+}
+
+// -----------------------------
+// Init
+// -----------------------------
+setInterval(updateLogs, 2000);
+loadFiles();
+
+</script>
+
+</body>
+</html>

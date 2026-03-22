@@ -1,0 +1,1 @@
+Es ist eine Rückkopplungsschleife, die sich selbst verstärkt

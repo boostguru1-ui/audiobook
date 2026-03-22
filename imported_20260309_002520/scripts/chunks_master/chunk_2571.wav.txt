@@ -1,0 +1,1 @@
+Städte haben ein Feld. Familien haben ein Feld. Firmen haben ein Feld.

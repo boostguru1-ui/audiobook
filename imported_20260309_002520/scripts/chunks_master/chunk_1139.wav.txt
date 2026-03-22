@@ -1,0 +1,1 @@
+Charakter beschreibt, wie wir uns selbst sehen möchten. State beschreibt, wie wir tatsächlich reagieren. Der Unterschied zeigt sich besonders unter Stress: Wenn der State kippt, verändert sich Verhalten schneller als jede moralische Absicht.

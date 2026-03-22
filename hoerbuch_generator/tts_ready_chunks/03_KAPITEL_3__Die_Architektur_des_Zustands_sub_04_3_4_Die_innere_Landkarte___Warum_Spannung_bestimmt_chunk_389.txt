@@ -1,0 +1,1 @@
+Jeder Zustand hat seine eigenen Verhaltensformen, seine eigenen Trigger, seine eigene Art der Weltinterpretation

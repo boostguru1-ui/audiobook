@@ -1,0 +1,1 @@
+Denn wenn States States anziehen, bedeutet das: Wir können Beziehungen verändern, indem wir unseren eigenen State verändern. Wir müssen nicht das ganze System kontrollieren – nur die eigene Signatur. Das Nervensystem des anderen reagiert darauf schneller, als Worte es je könnten.

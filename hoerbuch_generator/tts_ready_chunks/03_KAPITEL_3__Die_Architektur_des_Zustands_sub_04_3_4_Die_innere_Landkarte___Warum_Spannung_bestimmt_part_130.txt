@@ -1,0 +1,1 @@
+Verhalten ist die Oberfläche dieser tiefen Zustände. Jeder Zustand hat seine eigenen Verhaltensformen, seine eigenen Trigger, seine eigene Art der Weltinterpretation. Das bedeutet. Verhalten ist nicht das Problem und nicht die Lösung.
